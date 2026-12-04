@@ -21,7 +21,7 @@ My working system is built on Claude Code. It's private because it touches my in
 
 | Repo | What it is |
 |------|------------|
-| [openGym](https://github.com/theatosam/openGym) | Fork of the open-source gym tracker. 12 exercise-name aliases I wrote for Hevy imports were accepted into the 1.4.3 release branch |
+| [openGym](https://github.com/DuarteSantos8/openGym) | Open-source gym tracker (25k+ stars). [My commit](https://github.com/DuarteSantos8/openGym/commit/6164e9f) mapping 12 more Hevy exercise titles to its catalogue is merged into main |
 | [lead-research-agent](https://github.com/theatosam/lead-research-agent) | Scores B2B prospects against a written client profile and drafts one email per qualified lead for review. Python + Claude |
 | [lead-capture-crm](https://github.com/theatosam/lead-capture-crm) | Form to Google Sheets CRM to confirmation email to a day 3 and day 7 follow-up, with no duplicate sends. Python + Flask |
 | [ato-sam-landing](https://github.com/theatosam/ato-sam-landing) | Source for [theatosam.com](https://theatosam.com). Static HTML and CSS, with structured data for search and AI answers |
